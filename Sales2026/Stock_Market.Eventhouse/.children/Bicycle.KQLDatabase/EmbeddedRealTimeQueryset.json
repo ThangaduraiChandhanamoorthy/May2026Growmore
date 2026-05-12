@@ -1,0 +1,22 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "0e77eeed-ad10-41ef-a20b-6fe9b214619a",
+        "clusterUri": "https://trd-ga32kk0rsjgbaqr54y.z0.kusto.fabric.microsoft.com",
+        "type": "Fabric",
+        "databaseItemId": "34593bda-743a-42f9-887d-fb95ff02efba",
+        "databaseItemName": "Bicycle"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "ac9e0791-e2c5-468c-a736-f10519fb6bcf",
+        "content": "//***********************************************************************************************************\n// Here are two articles to help you get started with KQL:\n// KQL reference guide - https://aka.ms/KQLguide\n// SQL - KQL conversions - https://aka.ms/sqlcheatsheet\n//***********************************************************************************************************\n\n// Use \"take\" to view a sample number of records in the table and check the data.\nYOUR_TABLE_HERE\n| take 100\n\nselect count(*) from Bicycle\n\n\n\n\n// See how many records are in the table.\nYOUR_TABLE_HERE\n| count\n\n// This query returns the number of ingestions per hour in the given table.\nYOUR_TABLE_HERE\n| summarize IngestionCount = count() by bin(ingestion_time(), 1h)\n\n",
+        "title": "Tab",
+        "dataSourceId": "0e77eeed-ad10-41ef-a20b-6fe9b214619a"
+      }
+    ]
+  }
+}

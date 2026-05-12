@@ -1,0 +1,133 @@
+table emp_sales
+	lineageTag: 0524389a-1ea1-4c73-b447-b40fcaaf6d85
+	sourceLineageTag: [dbo].[emp_sales]
+
+	column EMPNO
+		dataType: int64
+		formatString: 0
+		lineageTag: afb2dadf-35bf-4fd2-9b74-bd52efe731df
+		sourceLineageTag: EMPNO
+		summarizeBy: sum
+		sourceColumn: EMPNO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ENAME
+		dataType: string
+		lineageTag: 500897eb-83e2-4e98-b271-f4f9fe8a7e81
+		sourceLineageTag: ENAME
+		summarizeBy: none
+		sourceColumn: ENAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column JOB
+		dataType: string
+		lineageTag: f5246ffe-0eec-4581-8527-39d67ca01d44
+		sourceLineageTag: JOB
+		summarizeBy: none
+		sourceColumn: JOB
+
+		annotation SummarizationSetBy = Automatic
+
+	column MGR
+		dataType: int64
+		formatString: 0
+		lineageTag: 90ef9b5b-08c4-4de6-bfce-c990688807f2
+		sourceLineageTag: MGR
+		summarizeBy: sum
+		sourceColumn: MGR
+
+		annotation SummarizationSetBy = Automatic
+
+	column HIREDATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 0c11720d-dfd2-461b-870d-c405c05227d3
+		sourceLineageTag: HIREDATE
+		summarizeBy: none
+		sourceColumn: HIREDATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 08d57c16-2ac6-463d-9280-a0f7e9a83747
+		sourceLineageTag: SAL
+		summarizeBy: sum
+		sourceColumn: SAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMM
+		dataType: int64
+		formatString: 0
+		lineageTag: 079f1c24-1aa5-4617-85fd-a8c4ab0e6ed6
+		sourceLineageTag: COMM
+		summarizeBy: sum
+		sourceColumn: COMM
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPTNO
+		dataType: int64
+		formatString: 0
+		lineageTag: d20ac077-66f5-4e6e-804f-7e61f6976e74
+		sourceLineageTag: DEPTNO
+		summarizeBy: sum
+		sourceColumn: DEPTNO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TransDate
+		dataType: string
+		lineageTag: 6a722280-4d5e-4e62-a974-df24fbd9203a
+		sourceLineageTag: TransDate
+		summarizeBy: none
+		sourceColumn: TransDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account
+		dataType: string
+		lineageTag: 23522de5-a153-4d77-b8e2-15fc6e9cf830
+		sourceLineageTag: Account
+		summarizeBy: none
+		sourceColumn: Account
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer
+		dataType: string
+		lineageTag: b9167a27-694d-40cc-8be1-d2ab99fd3844
+		sourceLineageTag: Customer
+		summarizeBy: none
+		sourceColumn: Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: 652844f3-36a0-476b-8042-c101e46c4871
+		sourceLineageTag: Department
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: string
+		lineageTag: b4671fde-897d-4728-a76f-cd8917507f65
+		sourceLineageTag: Amount
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition emp_sales = entity
+		mode: directLake
+		source
+			entityName: emp_sales
+			expressionSource: 'DirectLake - Bronze_Layer'
+

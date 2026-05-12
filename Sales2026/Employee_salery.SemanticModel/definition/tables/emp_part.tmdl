@@ -1,0 +1,55 @@
+table emp_part
+	lineageTag: 74b21cd5-147e-4c57-bb89-941d73f1816c
+	sourceLineageTag: [dbo].[emp_part]
+
+	column TransDate
+		dataType: string
+		lineageTag: 85bdbbe6-1ecb-442e-9a54-0a42b4a14c6e
+		sourceLineageTag: TransDate
+		summarizeBy: none
+		sourceColumn: TransDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Account
+		dataType: string
+		lineageTag: 7ddd2cf7-e276-4cc0-97f6-749a49797b3b
+		sourceLineageTag: Account
+		summarizeBy: none
+		sourceColumn: Account
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer
+		dataType: string
+		lineageTag: 849a0870-4fbf-48e8-89b0-7239d771bc57
+		sourceLineageTag: Customer
+		summarizeBy: none
+		sourceColumn: Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: 3485b019-050e-49e0-80d2-1d8931cba48c
+		sourceLineageTag: Department
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: string
+		lineageTag: e0c90bad-b9ec-4477-89bc-9b9d142750a6
+		sourceLineageTag: Amount
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition emp_part = entity
+		mode: directLake
+		source
+			entityName: emp_part
+			expressionSource: 'DirectLake - Bronze_Layer'
+

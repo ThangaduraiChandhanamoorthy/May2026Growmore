@@ -1,0 +1,61 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Sales Report- Gen2",
+  "queryGroups": [],
+  "documentLocale": "en-GB",
+  "queriesMetadata": {
+    "dep_clone": {
+      "queryId": "a95bb300-e2bc-4316-bbf5-6f0e88a1a52a",
+      "queryName": "dep_clone",
+      "loadEnabled": false
+    },
+    "emp_salary": {
+      "queryId": "393e0e4c-21ee-40d9-aa79-d37842189316",
+      "queryName": "emp_salary",
+      "loadEnabled": false
+    },
+    "publicholiday": {
+      "queryId": "0ec57dd8-d783-4c9d-8397-06c7b68d0b15",
+      "queryName": "publicholiday",
+      "loadEnabled": false
+    },
+    "Employee": {
+      "queryId": "f16c9691-1006-4e03-ba57-511f4b4daf8e",
+      "queryName": "Employee"
+    },
+    "DefaultDestination": {
+      "queryId": "92edd8a7-87d5-4bff-90df-4e74c88a968c",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "emp_salary_DataDestination": {
+      "queryId": "afbde3ba-9628-4e53-a74b-6ee2c70c3845",
+      "queryName": "emp_salary_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "dep_clone_DataDestination": {
+      "queryId": "7d57a44a-ccdb-4877-b807-eb8095a04e90",
+      "queryName": "dep_clone_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "publicholiday_DataDestination": {
+      "queryId": "c1db76f4-db47-4560-8843-dde5ac3d2add",
+      "queryName": "publicholiday_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"0675591a-6284-4076-b67a-5fd50fc50468\",\"DatasourceId\":\"5b29c61d-f64e-42f9-b939-916a72b79bad\"}"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "properties": {
+    "activities": [
+      {
+        "name": "If Condition1",
+        "type": "IfCondition",
+        "dependsOn": [],
+        "typeProperties": {
+          "expression": {
+            "value": "@if(equals(variables('Test'),0 ),true ,false )",
+            "type": "Expression"
+          },
+          "ifFalseActivities": [
+            {
+              "name": "False",
+              "type": "Wait",
+              "dependsOn": [],
+              "typeProperties": {
+                "waitTimeInSeconds": 1
+              }
+            }
+          ],
+          "ifTrueActivities": [
+            {
+              "name": "True",
+              "type": "Wait",
+              "dependsOn": [],
+              "typeProperties": {
+                "waitTimeInSeconds": 1
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "variables": {
+      "Test": {
+        "type": "Integer",
+        "defaultValue": 1
+      }
+    }
+  }
+}

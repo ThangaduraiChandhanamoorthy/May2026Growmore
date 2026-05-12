@@ -1,0 +1,60 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Bronze to silver_Gen2",
+  "queryGroups": [],
+  "documentLocale": "en-GB",
+  "queriesMetadata": {
+    "emp_sales": {
+      "queryId": "9e962018-aa5c-43fb-b330-367f3d8f45be",
+      "queryName": "emp_sales",
+      "loadEnabled": false
+    },
+    "publicholiday": {
+      "queryId": "c7630a9e-c213-44f4-9887-f074ec964ade",
+      "queryName": "publicholiday",
+      "loadEnabled": false
+    },
+    "emp_sales_DataDestination": {
+      "queryId": "02ccce20-75cf-4182-b1ae-f3ae9df7d59c",
+      "queryName": "emp_sales_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "emp_sales (2)": {
+      "queryId": "fae0f890-eb59-4695-8317-23d3c4b61475",
+      "queryName": "emp_sales (2)",
+      "loadEnabled": false
+    },
+    "emp_sales (3)": {
+      "queryId": "aec13b9b-4e00-41f5-939a-ea968b8da970",
+      "queryName": "emp_sales (3)",
+      "loadEnabled": false
+    },
+    "Append": {
+      "queryId": "4c66a1fc-2818-4211-9452-7f1588f85390",
+      "queryName": "Append",
+      "loadEnabled": false
+    },
+    "Left join": {
+      "queryId": "6aa621fe-d00a-4d30-bf2c-f98202a8b4aa",
+      "queryName": "Left join",
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "994a5a23-099c-451e-86e5-99c33496fefe",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"0675591a-6284-4076-b67a-5fd50fc50468\",\"DatasourceId\":\"5b29c61d-f64e-42f9-b939-916a72b79bad\"}"
+    }
+  ]
+}

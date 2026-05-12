@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "Sales Report- Gen2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2004e68e-54c4-9fa7-4986-cb9b59c3a95d"
+  }
+}

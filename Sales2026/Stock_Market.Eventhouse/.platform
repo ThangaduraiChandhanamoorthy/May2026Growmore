@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "Stock_Market",
+    "description": "Stock_Market"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83dbdb34-f270-b47b-48fd-5029dbb4060b"
+  }
+}

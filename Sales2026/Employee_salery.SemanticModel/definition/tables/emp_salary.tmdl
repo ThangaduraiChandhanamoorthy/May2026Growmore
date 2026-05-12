@@ -1,0 +1,88 @@
+table emp_salary
+	lineageTag: 0cf1d8db-2b4b-474a-8bf8-9a7fc0a32de7
+	sourceLineageTag: [dbo].[emp_salary]
+
+	column EMPNO
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bac8a4f-ac7c-4478-86db-3e0879acd3bf
+		sourceLineageTag: EMPNO
+		summarizeBy: sum
+		sourceColumn: EMPNO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ENAME
+		dataType: string
+		lineageTag: c9372efb-e2a8-4da2-b7f3-c3b2ff80ec53
+		sourceLineageTag: ENAME
+		summarizeBy: none
+		sourceColumn: ENAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column JOB
+		dataType: string
+		lineageTag: 1e371630-ee77-495a-8320-35e9bf79abe5
+		sourceLineageTag: JOB
+		summarizeBy: none
+		sourceColumn: JOB
+
+		annotation SummarizationSetBy = Automatic
+
+	column MGR
+		dataType: int64
+		formatString: 0
+		lineageTag: 7d82a2d2-0718-4b5f-9799-7cd8ed0b9e0e
+		sourceLineageTag: MGR
+		summarizeBy: sum
+		sourceColumn: MGR
+
+		annotation SummarizationSetBy = Automatic
+
+	column HIREDATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e9d55baf-adba-4126-96e8-8c74279d8b6d
+		sourceLineageTag: HIREDATE
+		summarizeBy: none
+		sourceColumn: HIREDATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 87d92425-ed5f-4509-9fa3-f43b7b1957c3
+		sourceLineageTag: SAL
+		summarizeBy: sum
+		sourceColumn: SAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMM
+		dataType: int64
+		formatString: 0
+		lineageTag: b4bc9e1a-4145-4369-9aae-4ddc4794bcbf
+		sourceLineageTag: COMM
+		summarizeBy: sum
+		sourceColumn: COMM
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPTNO
+		dataType: int64
+		formatString: 0
+		lineageTag: 73aaa737-7806-414d-838d-aa5600c7c593
+		sourceLineageTag: DEPTNO
+		summarizeBy: sum
+		sourceColumn: DEPTNO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition emp_salary = entity
+		mode: directLake
+		source
+			entityName: emp_salary
+			expressionSource: 'DirectLake - Bronze_Layer'
+

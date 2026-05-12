@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Braonze_Layer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "92e7e5b8-28f0-a719-4c97-a4493d591e14"
+  }
+}

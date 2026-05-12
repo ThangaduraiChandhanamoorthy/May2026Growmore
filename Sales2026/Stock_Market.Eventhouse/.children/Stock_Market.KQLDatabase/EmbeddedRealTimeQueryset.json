@@ -1,0 +1,22 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "337509e4-e9c9-42ee-b351-27d24430cfd9",
+        "clusterUri": "https://trd-ga32kk0rsjgbaqr54y.z0.kusto.fabric.microsoft.com",
+        "type": "Fabric",
+        "databaseItemId": "baa23393-7fca-426d-93e0-eeab54ef648e",
+        "databaseItemName": "Stock_Market"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "80296973-e6ea-471c-8914-4bb7becd6c47",
+        "content": "//***********************************************************************************************************\n// Here are two articles to help you get started with KQL:\n// KQL reference guide - https://aka.ms/KQLguide\n// SQL - KQL conversions - https://aka.ms/sqlcheatsheet\n//***********************************************************************************************************\n\n// Use \"take\" to view a sample number of records in the table and check the data.\nYOUR_TABLE_HERE\n| take 100\n\nselect count(*) from stocks\n\nstocks\n|project sector,['time'],volume\n|order by volume desc\n|limit 5000\n|render barchart \n \n\n\n\n\n// See how many records are in the table.\nYOUR_TABLE_HERE\n| count\n\n// This query returns the number of ingestions per hour in the given table.\nYOUR_TABLE_HERE\n| summarize IngestionCount = count() by bin(ingestion_time(), 1h)\n\n",
+        "title": "Tab",
+        "dataSourceId": "337509e4-e9c9-42ee-b351-27d24430cfd9"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+table population
+	lineageTag: 449438f4-d179-46d4-b0d8-524ec20d5ad9
+
+	column AA
+		dataType: string
+		lineageTag: c55b9fe2-217b-4238-96d3-8bb5ba9df7c8
+		summarizeBy: none
+		sourceColumn: AA
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aruba
+		dataType: string
+		lineageTag: a6d4e5de-d3ff-41bc-aaf9-e4a2313a4e57
+		summarizeBy: none
+		sourceColumn: Aruba
+
+		annotation SummarizationSetBy = Automatic
+
+	column 180
+		dataType: int64
+		formatString: 0
+		lineageTag: 54d6c8b5-c81f-41a3-a4fa-7a08f07891fe
+		summarizeBy: sum
+		sourceColumn: 180
+
+		annotation SummarizationSetBy = Automatic
+
+	partition population = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("rvfwct5geuculclkp4gxygra3a-kg5lnf5zr5juvhhji3f3q7aai4.datawarehouse.fabric.microsoft.com", "Dev_Bronze"),
+				    dbo_population = Source{[Schema="dbo",Item="population"]}[Data]
+				in
+				    dbo_population
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "KQLDashboard",
+    "displayName": "Stockmark data",
+    "description": "Stockmark data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c686004f-433d-b918-4f49-2072cb71e112"
+  }
+}
